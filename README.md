@@ -11,7 +11,7 @@ Encrypted data packs (OBB files) for **MegaHub-Android**, the Android karaoke ap
 | Songs | `defaultSongs.obb` | MIDI karaoke songs and `defaultSongs.db` | Optional |
 | Musics | `defaultMusics.obb` | MP3 songs and `defaultMusics.db` | Optional |
 | MVs | `defaultMVs.obb` | Music videos and `defaultMVs.db` | Optional |
-| BGVs | `defaultBGVs.obb` | Background videos | Always required |
+| BGVs | `defaultBGVs.obb` | Background videos | Required |
 
 The default SoundFont, fonts, the encrypted score cue and the typing sound stay inside the app APK, not in the packs.
 
